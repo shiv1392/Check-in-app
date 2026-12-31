@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Family check-in · Kumon Winter Garden</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="loginView" class="login-wrap">
+    <div class="card login-card">
+      <h1>Family check-in</h1>
+      <p class="muted">Use the PIN or private link issued by Kumon Winter Garden. You will only see your own children.</p>
+      <form id="pinForm" class="stack">
+        <div>
+          <label for="pin">Family PIN</label>
+          <input id="pin" inputmode="numeric" autocomplete="one-time-code" required>
+        </div>
+        <button class="btn" type="submit">Open family view</button>
+        <p id="loginError" class="muted"></p>
+      </form>
+    </div>
+  </div>
+  <div id="appView" class="hidden">
+    <header class="app-header">
+      <div>
+        <h1 id="familyName">Family check-in</h1>
+        <div class="sub">Only your linked children are shown.</div>
+      </div>
+      <button class="ghost" id="logoutBtn">Sign out</button>
+    </header>
+    <div id="livebar" class="livebar">
+      <span id="liveStatus">Connecting…</span>
+      <span id="lastUpdated">Last updated: —</span>
+    </div>
+    <div id="failBanner" class="banner">Could not save. Check your connection and try again, or ask the front desk.</div>
+    <main>
+      <div class="card">
+        <h2>Your children</h2>
+        <div id="children"></div>
+      </div>
+    </main>
+  </div>
+  <script src="/parent.js"></script>
+</body>
+</html>

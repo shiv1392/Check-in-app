@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kumon Winter Garden Attendance</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="loginView" class="login-wrap">
+    <div class="card login-card">
+      <h1>Kumon Winter Garden</h1>
+      <p class="muted">Center attendance. Staff sign in on this desk computer or another LAN device.</p>
+      <form id="loginForm" class="stack">
+        <div>
+          <label for="username">Username</label>
+          <input id="username" name="username" autocomplete="username" required>
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+        </div>
+        <button class="btn" type="submit">Sign in</button>
+        <p id="loginError" class="muted"></p>
+      </form>
+      <p class="small"><a href="/parent.html">Parent family check-in</a></p>
+    </div>
+  </div>
+
+  <div id="appView" class="hidden">
+    <header class="app-header">
+      <div>
+        <h1>Kumon Winter Garden Attendance</h1>
+        <div class="sub" id="whoami"></div>
+      </div>
+      <nav class="nav" id="nav"></nav>
+    </header>
+    <div id="livebar" class="livebar">
+      <span id="liveStatus">Connecting…</span>
+      <span id="lastUpdated">Last updated: —</span>
+    </div>
+    <div id="failBanner" class="banner">A write did not save. The host may be unreachable. Use the paper sheet, then enter those times as manual events when the server returns.</div>
+    <main id="main"></main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
