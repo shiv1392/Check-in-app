@@ -1,0 +1,24 @@
+{
+  "name": "kumon-attendance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first Kumon Center Attendance / Check-in for Kumon Winter Garden",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "tsx src/server/index.ts",
+    "dev": "tsx src/server/index.ts",
+    "build": "tsc --noEmit",
+    "test": "tsx --test --test-force-exit tests/*.test.ts",
+    "backup": "tsx scripts/backup.ts",
+    "restore": "tsx scripts/restore.ts",
+    "certs": "bash scripts/generate-certs.sh"
+  },
+  "dependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
+  }
+}
